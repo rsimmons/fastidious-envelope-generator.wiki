@@ -1,0 +1,9 @@
+
+- Do any necessary testing (including doing a local install)
+- Update version number in `package.json`
+- Update `CHANGELOG.md` (can use [this](http://keepachangelog.com/en/0.3.0/) format)
+- Commit
+- `git tag v$VERSION`
+- `git push origin —tags`
+- `npm publish`
+- Check [NPM page](https://www.npmjs.com/package/fastidious-envelope-generator)
